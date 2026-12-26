@@ -1,0 +1,4 @@
+Flask>=3,<4
+Flask-Cors
+numpy
+scikit-learn==1.8.0
